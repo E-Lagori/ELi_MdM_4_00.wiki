@@ -1,6 +1,6 @@
 # Welcome to the ELi_MdM_4_00 wiki!
 
-## Provides Documentation for ELi_MdM_4_00 motor driver
+Provides documentation for ELi_MdM_4_00 which is a ELagori motor driver capable of driving 3.6 A current at a voltage of 6.5 - 45V
 
 ## Structures
 ### Name: MD3_6_4_00_Pinconfig
@@ -26,7 +26,7 @@ The function is used to start the motor.
 
 03. **void setspeed(float speed)**
 The function sets the speed of the motor. 
-a. **speed** - type: float - Speed of the motor to be set, Basically sets the duty cycle. 
+> * **speed** - type: float - Speed of the motor to be set, Basically sets the duty cycle. 
 
 04. **void stopmotor()**
 The function is used to stop the motor. 
@@ -50,8 +50,8 @@ The function is used to start the motor.
 
 03. **void setspeed(float speed, bool dir)**
 The function sets the speed of the motor. 
-* **speed** - type: float - Speed of the motor to be set, Basically sets the duty cycle.
-* **dir** - Direction of the motor. 0 and 1 are the two directions 
+> * **speed** - type: float - Speed of the motor to be set, Basically sets the duty cycle.
+> * **dir** - Direction of the motor. 0 and 1 are the two directions 
 
 04. **void stopmotor()**
 The function is used to stop the motor. 
